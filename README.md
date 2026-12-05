@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mydeiirl&label=✦&color=9F9F9F&base=20000" />
+  <img src="https://komarev.com/ghpvc/?username=mydeiirl&label=cycles✦&color=9F9F9F&base=90000" />
 </p>
 
 
